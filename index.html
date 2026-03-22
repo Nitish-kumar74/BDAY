@@ -1,0 +1,1086 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+    <title>✨ Priya's 22nd Birthday ✨ | A Love Story in Moments</title>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700;900&family=Poppins:wght@300;400;500;600;700&family=Dancing+Script:wght@400;600;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome 6 -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: linear-gradient(135deg, #ffdde1 0%, #ee9ca7 100%);
+            font-family: 'Poppins', sans-serif;
+            overflow-x: hidden;
+            min-height: 100vh;
+            padding: 1.5rem;
+            position: relative;
+        }
+
+        /* Floating hearts canvas */
+        #hearts-canvas {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            z-index: 5;
+        }
+
+        /* Main container */
+        .birthday-wrapper {
+            max-width: 900px;
+            margin: 0 auto;
+            position: relative;
+            z-index: 20;
+        }
+
+        /* Main card */
+        .birthday-card {
+            background: rgba(255, 250, 245, 0.98);
+            backdrop-filter: blur(3px);
+            border-radius: 3rem;
+            box-shadow: 0 30px 50px rgba(0, 0, 0, 0.25), 0 0 0 12px rgba(255, 220, 200, 0.6);
+            overflow: hidden;
+            animation: floatIn 0.8s cubic-bezier(0.2, 0.9, 0.4, 1.1);
+        }
+
+        @keyframes floatIn {
+            0% { opacity: 0; transform: scale(0.95) translateY(30px); }
+            100% { opacity: 1; transform: scale(1) translateY(0); }
+        }
+
+        /* Hero section with animated gradient */
+        .hero {
+            background: linear-gradient(120deg, #f093fb 0%, #f5576c 100%);
+            padding: 2.5rem 2rem 3rem;
+            text-align: center;
+            color: white;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero::before {
+            content: "✨";
+            font-size: 120px;
+            position: absolute;
+            bottom: -20px;
+            left: -30px;
+            opacity: 0.2;
+            pointer-events: none;
+        }
+
+        .hero::after {
+            content: "🎂";
+            font-size: 100px;
+            position: absolute;
+            top: -20px;
+            right: -20px;
+            opacity: 0.2;
+            pointer-events: none;
+        }
+
+        .hero h1 {
+            font-family: 'Dancing Script', cursive;
+            font-size: 3.5rem;
+            font-weight: 700;
+            text-shadow: 3px 3px 6px rgba(0,0,0,0.2);
+            animation: glowPulse 2s infinite;
+        }
+
+        @keyframes glowPulse {
+            0%, 100% { text-shadow: 0 0 5px rgba(255,255,255,0.5); }
+            50% { text-shadow: 0 0 20px rgba(255,255,255,0.8); }
+        }
+
+        .age-badge {
+            background: rgba(255, 245, 200, 0.95);
+            display: inline-block;
+            padding: 0.5rem 1.8rem;
+            border-radius: 50px;
+            color: #c23b22;
+            font-weight: bold;
+            font-size: 1.2rem;
+            margin-top: 1rem;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+        }
+
+        .content {
+            padding: 2rem 2rem 2rem;
+        }
+
+        /* Typewriter romantic message */
+        .love-letter {
+            background: linear-gradient(135deg, #fff5f0, #ffe8e0);
+            border-radius: 2rem;
+            padding: 1.8rem;
+            margin-bottom: 2rem;
+            border-right: 5px solid #ff8a7a;
+            border-bottom: 5px solid #ffb6a3;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.05);
+        }
+
+        .typewriter-text {
+            font-family: 'Courier New', monospace;
+            font-size: 1rem;
+            line-height: 1.7;
+            color: #2d241f;
+            white-space: pre-wrap;
+            font-weight: 500;
+        }
+
+        /* Enhanced Photo Gallery with Messages */
+        .memory-showcase {
+            margin: 2rem 0;
+        }
+
+        .section-title {
+            font-family: 'Playfair Display', serif;
+            font-size: 2rem;
+            font-weight: 700;
+            color: #b34e38;
+            text-align: center;
+            margin-bottom: 1.8rem;
+            position: relative;
+        }
+
+        .section-title i {
+            background: #ff9a8b;
+            padding: 8px;
+            border-radius: 50%;
+            color: white;
+            margin: 0 10px;
+        }
+
+        .photo-memory-grid {
+            display: flex;
+            flex-direction: column;
+            gap: 1.8rem;
+        }
+
+        .memory-photo-card {
+            background: white;
+            border-radius: 2rem;
+            overflow: hidden;
+            box-shadow: 0 12px 28px rgba(0, 0, 0, 0.12);
+            transition: all 0.3s ease;
+            animation: fadeInUp 0.6s ease backwards;
+            cursor: pointer;
+            border: 1px solid rgba(255, 140, 110, 0.3);
+        }
+
+        .memory-photo-card:hover {
+            transform: translateY(-5px) scale(1.01);
+            box-shadow: 0 20px 35px rgba(0, 0, 0, 0.2);
+        }
+
+        .photo-container {
+            position: relative;
+            height: 280px;
+            overflow: hidden;
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+        }
+
+        .photo-overlay {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            background: linear-gradient(transparent, rgba(0,0,0,0.6));
+            padding: 20px;
+            color: white;
+            text-align: center;
+        }
+
+        .photo-caption-area {
+            padding: 1.2rem 1.5rem;
+            background: #fffaf7;
+        }
+
+        .memory-title {
+            font-size: 1.3rem;
+            font-weight: 700;
+            color: #c44b33;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            margin-bottom: 0.5rem;
+        }
+
+        .personal-msg {
+            font-size: 0.95rem;
+            color: #5a3e32;
+            line-height: 1.5;
+            font-style: italic;
+            border-left: 3px solid #ff8a7a;
+            padding-left: 12px;
+            margin-top: 8px;
+        }
+
+        /* Video Montage with Stylish Modal */
+        .video-montage-card {
+            background: linear-gradient(120deg, #2c2a2e, #1f1c1f);
+            border-radius: 1.8rem;
+            padding: 1.5rem;
+            text-align: center;
+            margin: 2rem 0;
+            cursor: pointer;
+            transition: 0.3s;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .video-montage-card:hover {
+            transform: scale(0.98);
+            background: linear-gradient(120deg, #3f2e2a, #2d1f1c);
+        }
+
+        .video-montage-card i {
+            font-size: 3rem;
+            color: #ffb347;
+            margin-bottom: 10px;
+        }
+
+        /* Modal for Video */
+        .modal {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0,0,0,0.9);
+            z-index: 1000;
+            justify-content: center;
+            align-items: center;
+            backdrop-filter: blur(8px);
+        }
+
+        .modal-content {
+            background: #fff0e8;
+            border-radius: 2rem;
+            max-width: 700px;
+            width: 90%;
+            padding: 1.5rem;
+            position: relative;
+            animation: modalPop 0.3s ease;
+        }
+
+        @keyframes modalPop {
+            from { transform: scale(0.8); opacity: 0; }
+            to { transform: scale(1); opacity: 1; }
+        }
+
+        .close-modal {
+            position: absolute;
+            right: 20px;
+            top: 15px;
+            font-size: 2rem;
+            cursor: pointer;
+            color: #c23b22;
+        }
+
+        .video-container {
+            width: 100%;
+            border-radius: 1rem;
+            overflow: hidden;
+            margin: 1rem 0;
+        }
+
+        .video-container video,
+        .video-container iframe {
+            width: 100%;
+            height: 350px;
+            border-radius: 1rem;
+        }
+
+        /* Proposal with runaway button */
+        .proposal-zone {
+            background: linear-gradient(135deg, #ffe6dd, #ffd4c8);
+            border-radius: 2rem;
+            padding: 2rem;
+            text-align: center;
+            margin: 2rem 0;
+        }
+
+        .btn-group {
+            display: flex;
+            gap: 1.5rem;
+            justify-content: center;
+            flex-wrap: wrap;
+            margin-top: 1.5rem;
+        }
+
+        .btn-yes {
+            background: #e84342;
+            color: white;
+            border: none;
+            padding: 0.9rem 2.5rem;
+            font-size: 1.2rem;
+            font-weight: bold;
+            border-radius: 60px;
+            cursor: pointer;
+            transition: all 0.2s;
+            box-shadow: 0 5px 15px rgba(232,67,66,0.4);
+        }
+
+        .btn-no {
+            background: #b0a1a0;
+            color: white;
+            border: none;
+            padding: 0.9rem 2rem;
+            font-size: 1.1rem;
+            font-weight: bold;
+            border-radius: 60px;
+            cursor: pointer;
+            transition: 0.1s;
+            position: relative;
+        }
+
+        .countdown-banner {
+            background: #ffe0d4;
+            border-radius: 2rem;
+            padding: 1rem;
+            text-align: center;
+            margin-top: 1rem;
+        }
+
+        footer {
+            background: #f9cfc0;
+            text-align: center;
+            padding: 1.2rem;
+            font-size: 0.85rem;
+            color: #8b4a35;
+        }
+
+        @keyframes fadeInUp {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        /* ========== ENHANCED MEDIA QUERIES (ADDED ONLY) ========== */
+        
+        /* For tablets and smaller desktops (max-width: 768px) */
+        @media (max-width: 768px) {
+            body {
+                padding: 1rem;
+            }
+            .birthday-card {
+                border-radius: 2rem;
+                box-shadow: 0 20px 35px rgba(0, 0, 0, 0.2), 0 0 0 8px rgba(255, 220, 200, 0.6);
+            }
+            .hero h1 {
+                font-size: 2.5rem;
+            }
+            .hero {
+                padding: 2rem 1.5rem 2.5rem;
+            }
+            .age-badge {
+                font-size: 1rem;
+                padding: 0.4rem 1.4rem;
+            }
+            .content {
+                padding: 1.5rem;
+            }
+            .section-title {
+                font-size: 1.8rem;
+            }
+            .photo-container {
+                height: 240px;
+            }
+            .memory-title {
+                font-size: 1.2rem;
+            }
+            .personal-msg {
+                font-size: 0.9rem;
+            }
+            .btn-yes, .btn-no {
+                padding: 0.7rem 1.8rem;
+                font-size: 1rem;
+            }
+            .modal-content {
+                width: 85%;
+                padding: 1.2rem;
+            }
+            .video-container video,
+            .video-container iframe {
+                height: 280px;
+            }
+            .love-letter {
+                padding: 1.2rem;
+            }
+            .typewriter-text {
+                font-size: 0.9rem;
+                line-height: 1.6;
+            }
+            .countdown-banner span {
+                font-size: 1.4rem;
+            }
+        }
+        
+        /* For mobile phones (max-width: 480px) */
+        @media (max-width: 480px) {
+            body {
+                padding: 0.75rem;
+            }
+            .hero h1 {
+                font-size: 1.8rem;
+            }
+            .hero {
+                padding: 1.5rem 1rem 2rem;
+            }
+            .hero::before {
+                font-size: 70px;
+                bottom: -15px;
+                left: -15px;
+            }
+            .hero::after {
+                font-size: 60px;
+                top: -15px;
+                right: -15px;
+            }
+            .age-badge {
+                font-size: 0.85rem;
+                padding: 0.3rem 1rem;
+                margin-top: 0.7rem;
+            }
+            .content {
+                padding: 1.2rem;
+            }
+            .section-title {
+                font-size: 1.5rem;
+                margin-bottom: 1.2rem;
+            }
+            .section-title i {
+                padding: 5px;
+                margin: 0 5px;
+                font-size: 0.9rem;
+            }
+            .photo-container {
+                height: 200px;
+            }
+            .photo-overlay {
+                padding: 12px;
+            }
+            .photo-overlay i {
+                font-size: 1.4rem;
+            }
+            .photo-caption-area {
+                padding: 0.9rem 1rem;
+            }
+            .memory-title {
+                font-size: 1rem;
+                gap: 5px;
+            }
+            .personal-msg {
+                font-size: 0.8rem;
+                padding-left: 8px;
+            }
+            .video-montage-card {
+                padding: 1rem;
+                margin: 1.5rem 0;
+            }
+            .video-montage-card i {
+                font-size: 2.2rem;
+            }
+            .video-montage-card h3 {
+                font-size: 1rem;
+            }
+            .video-montage-card p {
+                font-size: 0.8rem;
+            }
+            .proposal-zone {
+                padding: 1.2rem;
+                margin: 1.5rem 0;
+            }
+            .proposal-zone h2 {
+                font-size: 1.6rem;
+            }
+            .btn-group {
+                gap: 1rem;
+                margin-top: 1rem;
+            }
+            .btn-yes, .btn-no {
+                padding: 0.6rem 1.2rem;
+                font-size: 0.9rem;
+            }
+            .countdown-banner {
+                padding: 0.8rem;
+                font-size: 0.85rem;
+            }
+            .countdown-banner span {
+                font-size: 1.2rem;
+            }
+            footer {
+                padding: 0.8rem;
+                font-size: 0.7rem;
+            }
+            .love-letter {
+                padding: 1rem;
+                margin-bottom: 1.5rem;
+            }
+            .typewriter-text {
+                font-size: 0.8rem;
+                line-height: 1.5;
+            }
+            .modal-content {
+                width: 92%;
+                padding: 1rem;
+            }
+            .modal-content h3 {
+                font-size: 1.1rem;
+            }
+            .video-container video,
+            .video-container iframe {
+                height: 200px;
+            }
+            .close-modal {
+                font-size: 1.8rem;
+                top: 8px;
+                right: 12px;
+            }
+            .personal-message {
+                padding: 1rem;
+                margin: 0.8rem 0;
+            }
+            .personal-message p {
+                font-size: 0.85rem;
+            }
+            .memory-showcase {
+                margin: 1.2rem 0;
+            }
+            .photo-memory-grid {
+                gap: 1.2rem;
+            }
+            .btn-no {
+                position: relative;
+                left: 0;
+                top: 0;
+            }
+        }
+        
+        /* For very small devices (max-width: 360px) */
+        @media (max-width: 360px) {
+            .hero h1 {
+                font-size: 1.5rem;
+            }
+            .hero {
+                padding: 1.2rem 0.8rem 1.6rem;
+            }
+            .age-badge {
+                font-size: 0.75rem;
+                padding: 0.2rem 0.8rem;
+            }
+            .content {
+                padding: 1rem;
+            }
+            .section-title {
+                font-size: 1.3rem;
+            }
+            .photo-container {
+                height: 170px;
+            }
+            .memory-title {
+                font-size: 0.9rem;
+            }
+            .personal-msg {
+                font-size: 0.75rem;
+            }
+            .btn-yes, .btn-no {
+                padding: 0.5rem 1rem;
+                font-size: 0.8rem;
+            }
+            .proposal-zone h2 {
+                font-size: 1.4rem;
+            }
+            .countdown-banner span {
+                font-size: 1rem;
+            }
+            .video-container video,
+            .video-container iframe {
+                height: 170px;
+            }
+            .typewriter-text {
+                font-size: 0.75rem;
+            }
+        }
+        
+        /* For landscape orientation on mobile devices */
+        @media (max-width: 768px) and (orientation: landscape) {
+            body {
+                padding: 0.8rem;
+            }
+            .hero {
+                padding: 1rem 1rem 1.5rem;
+            }
+            .hero h1 {
+                font-size: 1.8rem;
+            }
+            .photo-container {
+                height: 180px;
+            }
+            .content {
+                padding: 1rem;
+            }
+            .memory-photo-card {
+                display: flex;
+                flex-direction: row;
+                align-items: center;
+            }
+            .photo-container {
+                width: 45%;
+                height: 160px;
+                flex-shrink: 0;
+            }
+            .photo-caption-area {
+                width: 55%;
+                padding: 0.8rem;
+            }
+            .photo-memory-grid {
+                gap: 1rem;
+            }
+            .video-montage-card {
+                padding: 0.8rem;
+            }
+            .video-container video,
+            .video-container iframe {
+                height: 220px;
+            }
+        }
+        
+        /* For tablets in landscape (max-width: 1024px) */
+        @media (min-width: 769px) and (max-width: 1024px) {
+            .birthday-wrapper {
+                max-width: 800px;
+            }
+            .hero h1 {
+                font-size: 3rem;
+            }
+            .photo-container {
+                height: 260px;
+            }
+            .section-title {
+                font-size: 1.9rem;
+            }
+            .content {
+                padding: 1.8rem;
+            }
+        }
+        
+        /* High-resolution screens (optional, for better scaling) */
+        @media (min-width: 1400px) {
+            .birthday-wrapper {
+                max-width: 1000px;
+            }
+            .hero h1 {
+                font-size: 4rem;
+            }
+            .photo-container {
+                height: 320px;
+            }
+            .typewriter-text {
+                font-size: 1.1rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<canvas id="hearts-canvas"></canvas>
+
+<div class="birthday-wrapper">
+    <div class="birthday-card">
+        <div class="hero">
+            <h1>🎀 Happy 22nd Birthday Priya 🎀</h1>
+            <div class="age-badge">
+                <i class="fas fa-heart"></i> "22 Reasons Why I Love You" <i class="fas fa-heart"></i>
+            </div>
+            <p style="margin-top: 15px;"><i class="fas fa-star"></i> You Are My Favorite Story • Journey with You <i class="fas fa-star"></i></p>
+        </div>
+
+        <div class="content">
+            <!-- Typewriter Effect Message -->
+            <div class="love-letter">
+                <div class="typewriter-text" id="typewriterMsg"></div>
+            </div>
+
+            <!-- ========== 📸 PHOTO GALLERY ========== -->
+            <div class="memory-showcase">
+                <div class="section-title">
+                    <i class="fas fa-camera"></i> Our Precious Frames <i class="fas fa-heart"></i>
+                </div>
+                <div class="photo-memory-grid" id="photoGalleryGrid"></div>
+            </div>
+
+            <!-- ========== 🎥 VIDEO MONTAGE SECTION ========== -->
+            <div class="video-montage-card" id="openVideoModalBtn">
+                <i class="fas fa-play-circle"></i>
+                <h3 style="color: white;">🎥 Watch Our Memory Montage 🎥</h3>
+                <p style="color: #ffcfb0;">Messages from friends + our beautiful moments together</p>
+                <small style="color: #f9ac7c;">✨ Click to play ✨</small>
+            </div>
+
+            <!-- Personal Love Note -->
+            <div class="personal-message" style="background: #fff0ea; border-radius: 1.8rem; padding: 1.5rem; text-align: center; margin: 1rem 0;">
+                <i class="fas fa-feather-alt" style="font-size: 2rem; color: #e8644a;"></i>
+                <p style="font-size: 1rem; margin-top: 10px;">💌 <strong>For you, Priya:</strong> Every moment with you feels like a beautiful song. You're the reason my world is brighter. This 22nd birthday, I wish you infinite joy, love, and magic. You deserve the universe. 💫</p>
+            </div>
+
+            <!-- Proposal Section -->
+            <div class="proposal-zone">
+                <h2 style="font-family: 'Dancing Script'; font-size: 2rem; color: #bc3f2b;">💍 A Special Invitation 💍</h2>
+                <p>Will you go on a magical date with me to celebrate your birthday?</p>
+                <div class="btn-group">
+                    <button class="btn-yes" id="yesBtnProposal">💖 Yes! A Thousand Times Yes 💖</button>
+                    <button class="btn-no" id="runawayNoBtn">😅 Not Sure...</button>
+                </div>
+                <div id="proposalReply" style="margin-top: 1rem; font-weight: 500; min-height: 50px;"></div>
+            </div>
+
+            <!-- Countdown -->
+            <div class="countdown-banner">
+                <i class="far fa-clock"></i> ⏳ Until We Meet Again (Dream Date Countdown):<br>
+                <span id="nextMeetCountdown" style="font-size: 1.8rem; font-weight: bold; color: #bc3f2b;">--</span>
+            </div>
+        </div>
+        <footer>
+            <i class="fas fa-heartbeat"></i> Made with infinite love for Priya | Floating Hearts & Endless Smiles <i class="fas fa-heart"></i>
+        </footer>
+    </div>
+</div>
+
+<!-- ========== 🎬 VIDEO MODAL ========== -->
+<div id="videoModal" class="modal">
+    <div class="modal-content">
+        <span class="close-modal">&times;</span>
+        <h3 style="color:#b34e38; text-align:center;">🎬 Our Special Montage 🎬</h3>
+        <div class="video-container" id="videoContainer">
+            <!-- ✅ CORRECT WAY: Use relative path for local video file -->
+            <video id="localVideo" controls style="width: 100%; border-radius: 1rem;">
+                <source src="src/images/WhatsApp Video 2026-03-20 at 10.44.11 PM.mp4" type="video/mp4">
+                Your browser doesn't support video.
+            </video>
+        </div>
+        <p style="text-align:center; margin-top:10px;">✨ A collection of our beautiful memories and messages from friends ✨</p>
+    </div>
+</div>
+
+<script>
+    // ========== FLOATING HEARTS ANIMATION ==========
+    const canvas = document.getElementById('hearts-canvas');
+    let ctx = canvas.getContext('2d');
+    let heartsList = [];
+    let animFrame;
+
+    function resizeCanvas() {
+        canvas.width = window.innerWidth;
+        canvas.height = window.innerHeight;
+    }
+    window.addEventListener('resize', () => { resizeCanvas(); initHearts(50); });
+
+    class HeartParticle {
+        constructor(x, y, size, vx, vy, opacity) {
+            this.x = x; this.y = y; this.size = size; this.vx = vx; this.vy = vy; this.opacity = opacity;
+        }
+        draw() {
+            ctx.save();
+            ctx.globalAlpha = this.opacity;
+            ctx.font = `${this.size}px "Font Awesome 6 Free"`;
+            ctx.fillStyle = '#ff4f6c';
+            ctx.fillText('❤️', this.x, this.y);
+            ctx.restore();
+        }
+        update() {
+            this.x += this.vx;
+            this.y += this.vy;
+            if (this.y > canvas.height + 60 || this.x < -50 || this.x > canvas.width + 50) this.reset();
+        }
+        reset() {
+            this.x = Math.random() * canvas.width;
+            this.y = -30;
+            this.size = 16 + Math.random() * 24;
+            this.vx = (Math.random() - 0.5) * 0.8;
+            this.vy = 0.7 + Math.random() * 1.4;
+            this.opacity = 0.5 + Math.random() * 0.5;
+        }
+    }
+
+    function initHearts(count) {
+        heartsList = [];
+        for (let i = 0; i < count; i++) {
+            let h = new HeartParticle(Math.random() * canvas.width, Math.random() * canvas.height, 18 + Math.random() * 22, (Math.random() - 0.5) * 0.6, 0.8 + Math.random() * 1.5, 0.5);
+            heartsList.push(h);
+        }
+    }
+
+    function animateHearts() {
+        if (!ctx) return;
+        ctx.clearRect(0, 0, canvas.width, canvas.height);
+        for (let h of heartsList) { h.update(); h.draw(); }
+        animFrame = requestAnimationFrame(animateHearts);
+    }
+    resizeCanvas();
+    initHearts(55);
+    animateHearts();
+
+    // ========== TYPEWRITER MESSAGE ==========
+    const sweetMessage = `🎀 My Dearest Priya, 🎀\n\nFrom the first time I saw you, I knew you were extraordinary. Today, you turn 22 — another chapter of your beautiful story. \n\n✨ 22 reasons? Let me count the ways: your kindness, your laughter that fills my soul, your dreams that inspire me, the way you hold my hand, your messy hair mornings, your courage, your intelligence, your silly dance moves, your heart of gold... I could go on forever.\n\nYou are my greatest adventure, my favorite hello, and my hardest goodbye. On this special day, I wish for your every dream to come true. Happy 22nd Birthday, my love. Here's to forever with you. 🌹\n\nYours eternally, ❤️`;
+
+    let idx = 0;
+    const typeEl = document.getElementById('typewriterMsg');
+    function typeWriterEffect() {
+        if (idx < sweetMessage.length) {
+            typeEl.innerHTML = sweetMessage.substring(0, idx+1) + '<span class="cursor" style="display:inline-block;width:2px;background:#ff6a88;animation: blink 0.8s infinite;">|</span>';
+            idx++;
+            setTimeout(typeWriterEffect, 35);
+        } else {
+            typeEl.innerHTML = sweetMessage + '<span class="cursor" style="display:inline-block;width:2px;background:#ff6a88;">|</span>';
+        }
+    }
+    typeWriterEffect();
+
+    // ========== 📸 PHOTO GALLERY - INSTRUCTIONS ==========
+    // 📌 IMPORTANT: To add your photos:
+    // 1. Create a folder named "images" in the same location as this HTML file
+    // 2. Copy your photos to that folder and rename them as:
+    //    - photo1.jpg, photo2.jpg, photo3.jpg, photo4.jpg, photo5.jpg, photo6.jpg
+    // 3. Or replace the paths below with your actual image URLs
+    
+    const memoryData = [
+        { 
+            imageUrl: "src/images/WhatsApp Image 2026-03-20 at 11.20.56 PM.jpeg",  // ← Place your 1st photo here (rename to photo1.jpg)
+            title: "The Day We First Met", 
+            msg: "Priya, that day I felt butterflies for the first time. Your smile still haunts me in the best way. You looked like an angel. 💖" 
+        },
+        { 
+            imageUrl: "src/images/WhatsApp Image 2026-03-20 at 11.20.57 PM.jpeg",  // ← Place your 2nd photo here (rename to photo2.jpg)
+            title: "Our First Coffee Date", 
+            msg: "We talked for hours and I didn't want it to end. You stole my heart with that laugh. Best coffee of my life. ☕✨" 
+        },
+        { 
+            imageUrl: "src/images/WhatsApp Image 2026-03-20 at 11.20.58 PM.jpeg",  // ← Place your 3rd photo here (rename to photo3.jpg)
+            title: "Sunset at the Beach", 
+            msg: "You said the sunset was beautiful, but I was looking at you the whole time. Golden hour with you = pure magic. 🌊💫" 
+        },
+        { 
+            imageUrl: "src/images/Screenshot (3).png",  // ← Place your 4th photo here (rename to photo4.jpg)
+            title: "Your 21st Surprise", 
+            msg: "Seeing your eyes light up made my whole year. I promised to make every birthday unforgettable. Here's to another one! 🎉🎈" 
+        },
+        { 
+            imageUrl: "src/images/WhatsApp Image 2026-03-21 at 11.04.16 PM.jpeg",  // ← Place your 5th photo here (rename to photo5.jpg)
+            title: "Painting Together", 
+            msg: "You painted my world with colors I never knew existed. That day we laughed until paint was everywhere. My masterpiece is you. 🎨💕" 
+        },
+        { 
+            imageUrl: "src/images/WhatsApp Image 2026-03-21 at 11.02.45 PM.jpeg",  // ← Place your 6th photo here (rename to photo6.jpg)
+            title: "Stargazing Night", 
+            msg: "Under the stars, I realized I want to share every constellation with you. You're my universe, Priya. 🌟🌌" 
+        }
+    ];
+
+    const galleryGrid = document.getElementById('photoGalleryGrid');
+    memoryData.forEach((item, index) => {
+        const card = document.createElement('div');
+        card.className = 'memory-photo-card';
+        card.style.animationDelay = `${index * 0.1}s`;
+        card.innerHTML = `
+            <div class="photo-container" style="background-image: url('${item.imageUrl}');">
+                <div class="photo-overlay">
+                    <i class="fas fa-heart" style="font-size: 2rem; color: #ff6f61; text-shadow: 1px 1px 2px black;"></i>
+                    <span style="font-size: 0.9rem; display: block; margin-top: 5px;">✨ Memory ${index+1} ✨</span>
+                </div>
+            </div>
+            <div class="photo-caption-area">
+                <div class="memory-title">
+                    <i class="fas fa-camera"></i> ${item.title}
+                </div>
+                <div class="personal-msg">
+                    <i class="fas fa-envelope" style="color:#ff7a5c;"></i> 💌 ${item.msg}
+                </div>
+            </div>
+        `;
+        card.addEventListener('click', () => {
+            showTemporaryHeartPopup(`💖 ${item.title} - Clicked with love! 💖`);
+        });
+        galleryGrid.appendChild(card);
+    });
+
+    function showTemporaryHeartPopup(msgText) {
+        const popup = document.createElement('div');
+        popup.innerText = msgText;
+        popup.style.position = 'fixed';
+        popup.style.bottom = '30%';
+        popup.style.left = '50%';
+        popup.style.transform = 'translateX(-50%)';
+        popup.style.background = '#ffb7b2';
+        popup.style.color = '#4a1e10';
+        popup.style.padding = '12px 24px';
+        popup.style.borderRadius = '50px';
+        popup.style.fontWeight = 'bold';
+        popup.style.zIndex = '999';
+        popup.style.boxShadow = '0 6px 20px rgba(0,0,0,0.2)';
+        popup.style.fontSize = '1rem';
+        document.body.appendChild(popup);
+        setTimeout(() => popup.remove(), 1500);
+    }
+
+    // ========== 🎥 VIDEO MODAL HANDLING ==========
+    const modal = document.getElementById('videoModal');
+    const openBtn = document.getElementById('openVideoModalBtn');
+    const closeSpan = document.querySelector('.close-modal');
+    const videoElement = document.getElementById('localVideo');
+
+    openBtn.addEventListener('click', () => {
+        modal.style.display = 'flex';
+        if (videoElement) {
+            videoElement.play().catch(e => console.log("Click play to start video"));
+        }
+    });
+    
+    closeSpan.addEventListener('click', () => {
+        modal.style.display = 'none';
+        if (videoElement) {
+            videoElement.pause();
+        }
+    });
+    
+    window.addEventListener('click', (e) => {
+        if (e.target === modal) {
+            modal.style.display = 'none';
+            if (videoElement) {
+                videoElement.pause();
+            }
+        }
+    });
+
+    // ========== RUNAWAY NO BUTTON ==========
+    const noBtn = document.getElementById('runawayNoBtn');
+    const yesBtn = document.getElementById('yesBtnProposal');
+    const proposalReplyDiv = document.getElementById('proposalReply');
+
+    function moveNoButtonRandom() {
+        const container = document.querySelector('.proposal-zone');
+        if (!container) return;
+        const containerRect = container.getBoundingClientRect();
+        const btnRect = noBtn.getBoundingClientRect();
+        const maxX = containerRect.width - btnRect.width - 20;
+        const maxY = containerRect.height - btnRect.height - 30;
+        const randX = Math.max(5, Math.min(maxX, Math.random() * maxX));
+        const randY = Math.max(5, Math.min(maxY, Math.random() * maxY));
+        noBtn.style.position = 'relative';
+        noBtn.style.left = `${randX}px`;
+        noBtn.style.top = `${randY}px`;
+        noBtn.style.transition = 'all 0.2s cubic-bezier(0.2, 1.2, 0.8, 1)';
+    }
+
+    noBtn.addEventListener('mouseenter', () => {
+        moveNoButtonRandom();
+    });
+    noBtn.addEventListener('click', (e) => {
+        e.preventDefault();
+        moveNoButtonRandom();
+        proposalReplyDiv.innerHTML = "😜 Haha, you're playing hard to get! But I know you'll say YES eventually 😘💖";
+        proposalReplyDiv.style.color = "#b33f2a";
+    });
+
+    yesBtn.addEventListener('click', () => {
+        proposalReplyDiv.innerHTML = "💍💖 YAY! You've made my day! Our dream date will be absolutely magical! I love you, Priya! 💖🎉✨";
+        proposalReplyDiv.style.color = "#228B22";
+        for (let i=0; i<50; i++) {
+            setTimeout(() => {
+                let heartEl = document.createElement('div');
+                heartEl.innerHTML = '❤️';
+                heartEl.style.position = 'fixed';
+                heartEl.style.left = Math.random() * window.innerWidth + 'px';
+                heartEl.style.top = '70%';
+                heartEl.style.fontSize = (20 + Math.random() * 25) + 'px';
+                heartEl.style.pointerEvents = 'none';
+                heartEl.style.zIndex = '1000';
+                heartEl.style.opacity = '0.9';
+                heartEl.style.transition = 'all 1.2s ease-out';
+                document.body.appendChild(heartEl);
+                setTimeout(() => {
+                    heartEl.style.transform = `translateY(-${window.innerHeight * 0.5}px) rotate(20deg)`;
+                    heartEl.style.opacity = '0';
+                    setTimeout(() => heartEl.remove(), 1300);
+                }, 20);
+            }, i * 50);
+        }
+    });
+
+    // ========== COUNTDOWN ==========
+    const meetDate = new Date(2026, 3, 18, 18, 0, 0);
+    function updateMeetingCountdown() {
+        const now = new Date();
+        const diff = meetDate - now;
+        if (diff <= 0) {
+            document.getElementById('nextMeetCountdown').innerHTML = "🎉 It's TODAY! Can't wait to see you! 🎉";
+            return;
+        }
+        const days = Math.floor(diff / (1000*60*60*24));
+        const hours = Math.floor((diff % (86400000)) / 3600000);
+        const mins = Math.floor((diff % 3600000) / 60000);
+        const secs = Math.floor((diff % 60000) / 1000);
+        document.getElementById('nextMeetCountdown').innerHTML = `${days}d ${hours}h ${mins}m ${secs}s ✨`;
+    }
+    updateMeetingCountdown();
+    setInterval(updateMeetingCountdown, 1000);
+
+    // ========== 🎵 AUDIO MUSIC ==========
+    const musicDiv = document.createElement('div');
+    musicDiv.style.position = 'fixed';
+    musicDiv.style.bottom = '25px';
+    musicDiv.style.left = '25px';
+    musicDiv.style.backgroundColor = '#ffaa99';
+    musicDiv.style.padding = '10px 16px';
+    musicDiv.style.borderRadius = '40px';
+    musicDiv.style.zIndex = '99';
+    musicDiv.style.cursor = 'pointer';
+    musicDiv.style.fontSize = '1rem';
+    musicDiv.style.boxShadow = '0 4px 12px rgba(0,0,0,0.2)';
+    musicDiv.innerHTML = '<i class="fas fa-headphones"></i> Play Romance BGM';
+    document.body.appendChild(musicDiv);
+    
+    // 📌 Replace this with your actual audio file URL or local path
+    const audioUrl = "src/images/WhatsApp Audio 2026-03-21 at 1.21.41 PM.mpeg";  // ← Place your audio file in "music" folder or use online URL
+    let bgAudio = new Audio(audioUrl);
+    bgAudio.loop = true;
+    bgAudio.volume = 0.2;
+    let musicOn = false;
+    
+    musicDiv.addEventListener('click', () => {
+        if (!musicOn) {
+            bgAudio.play().catch(e => {
+                console.log("Please click again to play music");
+                alert("🎵 Click again to play background music (browser requires user interaction)");
+            });
+            musicDiv.innerHTML = '<i class="fas fa-music"></i> BGM Playing ♪';
+            musicDiv.style.background = "#e84342";
+            musicDiv.style.color = "white";
+            musicOn = true;
+        } else {
+            bgAudio.pause();
+            musicDiv.innerHTML = '<i class="fas fa-headphones"></i> Play Romance BGM';
+            musicDiv.style.background = "#ffaa99";
+            musicDiv.style.color = "black";
+            musicOn = false;
+        }
+    });
+    
+    const style = document.createElement('style');
+    style.textContent = `@keyframes blink { 0%, 100% { opacity: 1; } 50% { opacity: 0; } }`;
+    document.head.appendChild(style);
+</script>
+</body>
+</html>
