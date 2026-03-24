@@ -765,9 +765,9 @@
         <span class="close-modal">&times;</span>
         <h3 style="color:#b34e38; text-align:center;">🎬 Our Special Montage 🎬</h3>
         <div class="video-container" id="videoContainer">
-            <!-- ✅ CORRECT WAY: Use relative path for local video file -->
+            <!-- ✅ FIXED: Remove 'public/' from path - use absolute path from root -->
             <video id="localVideo" controls style="width: 100%; border-radius: 1rem;">
-                <source src="public/images/video.mp4" type="video/mp4">
+                <source src="/images/video.mp4" type="video/mp4">
                 Your browser doesn't support video.
             </video>
         </div>
@@ -849,41 +849,36 @@
     }
     typeWriterEffect();
 
-    // ========== 📸 PHOTO GALLERY - INSTRUCTIONS ==========
-    // 📌 IMPORTANT: To add your photos:
-    // 1. Create a folder named "images" in the same location as this HTML file
-    // 2. Copy your photos to that folder and rename them as:
-    //    - photo1.jpg, photo2.jpg, photo3.jpg, photo4.jpg, photo5.jpg, photo6.jpg
-    // 3. Or replace the paths below with your actual image URLs
-    
+    // ========== 📸 PHOTO GALLERY - FIXED PATHS ==========
+    // ✅ FIXED: Remove 'public/' from all image paths
     const memoryData = [
         { 
-            imageUrl: "public/images/img1.png",  // ← Place your 1st photo here (rename to photo1.jpg)
+            imageUrl: "/images/img1.png",
             title: "The Day We First Met", 
             msg: "Priya, that day I felt butterflies for the first time. Your smile still haunts me in the best way. You looked like an angel. 💖" 
         },
         { 
-            imageUrl: "public/images/img2.jpeg",  // ← Place your 2nd photo here (rename to photo2.jpg)
+            imageUrl: "/images/img2.jpeg",
             title: "Our First Coffee Date", 
             msg: "We talked for hours and I didn't want it to end. You stole my heart with that laugh. Best coffee of my life. ☕✨" 
         },
         { 
-            imageUrl: "public/images/img3.jpeg",  // ← Place your 3rd photo here (rename to photo3.jpg)
+            imageUrl: "/images/img3.jpeg",
             title: "Sunset at the Beach", 
             msg: "You said the sunset was beautiful, but I was looking at you the whole time. Golden hour with you = pure magic. 🌊💫" 
         },
         { 
-            imageUrl: "public/images/img4.jpeg",  // ← Place your 4th photo here (rename to photo4.jpg)
+            imageUrl: "/images/img4.jpeg",
             title: "Your 21st Surprise", 
             msg: "Seeing your eyes light up made my whole year. I promised to make every birthday unforgettable. Here's to another one! 🎉🎈" 
         },
         { 
-            imageUrl: "public/images/img5.jpeg",  // ← Place your 5th photo here (rename to photo5.jpg)
+            imageUrl: "/images/img5.jpeg",
             title: "Painting Together", 
             msg: "You painted my world with colors I never knew existed. That day we laughed until paint was everywhere. My masterpiece is you. 🎨💕" 
         },
         { 
-            imageUrl: "public/images/img6.jpeg",  // ← Place your 6th photo here (rename to photo6.jpg)
+            imageUrl: "/images/img6.jpeg",
             title: "Stargazing Night", 
             msg: "Under the stars, I realized I want to share every constellation with you. You're my universe, Priya. 🌟🌌" 
         }
@@ -1037,7 +1032,7 @@
     updateMeetingCountdown();
     setInterval(updateMeetingCountdown, 1000);
 
-    // ========== 🎵 AUDIO MUSIC ==========
+    // ========== 🎵 AUDIO MUSIC - FIXED PATH ==========
     const musicDiv = document.createElement('div');
     musicDiv.style.position = 'fixed';
     musicDiv.style.bottom = '25px';
@@ -1052,8 +1047,8 @@
     musicDiv.innerHTML = '<i class="fas fa-headphones"></i> Play Romance BGM';
     document.body.appendChild(musicDiv);
     
-    // 📌 Replace this with your actual audio file URL or local path
-    const audioUrl = "public/images/audio.mpeg";  // ← Place your audio file in "music" folder or use online URL
+    // ✅ FIXED: Remove 'public/' from audio path
+    const audioUrl = "/images/audio.mpeg";
     let bgAudio = new Audio(audioUrl);
     bgAudio.loop = true;
     bgAudio.volume = 0.2;
